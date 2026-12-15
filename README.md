@@ -16,7 +16,7 @@ Durante mi formación en Henry participé en proyectos colaborativos utilizando 
 
 Me considero una persona responsable, comprometida y con muchas ganas de seguir aprendiendo. Actualmente busco mi primera oportunidad como Frontend o Full Stack Developer para continuar creciendo profesionalmente y aportar valor a nuevos desafíos.
 
-🌱 **Actualmente me encuentro en búsqueda de mi primera oportunidad profesional.**
+🌱 **Busco mi primera oportunidad como Frontend Developer.**
 
 ---
 
